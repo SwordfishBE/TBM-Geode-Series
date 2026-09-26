@@ -1,0 +1,72 @@
+{
+  "type": "minecraft:geode",
+  "blocks": {
+    "filling_provider": {
+      "id": "minecraft:air"
+    },
+    "inner_layer_provider": {
+      "id": "minecraft:deepslate",
+      "properties": {
+        "axis": "y"
+      }
+    },
+    "alternate_inner_layer_provider": {
+      "id": "minecraft:deepslate_diamond_ore"
+    },
+    "middle_layer_provider": {
+      "id": "minecraft:tuff"
+    },
+    "outer_layer_provider": {
+      "id": "minecraft:deepslate",
+      "properties": {
+        "axis": "y"
+      }
+    },
+    "inner_placements": [
+      {
+        "id": "minecraft:deepslate_diamond_ore"
+      },
+      {
+        "id": "minecraft:deepslate_diamond_ore"
+      },
+      {
+        "id": "minecraft:deepslate_diamond_ore"
+      }
+    ],
+    "cannot_replace": "#tbm_ore_geode_tags:diamond_geode_cannot_replace",
+    "invalid_blocks": "#tbm_ore_geode_tags:diamond_geode_cannot_replace"
+  },
+  "layers": {
+    "filling": 0.85,
+    "inner_layer": 1.1,
+    "middle_layer": 1.6,
+    "outer_layer": 2.1
+  },
+  "crack": {
+    "generate_crack_chance": 0.35,
+    "base_crack_size": 1,
+    "crack_point_offset": 1
+  },
+  "noise_multiplier": 0.05,
+  "use_potential_placements_chance": 1,
+  "use_alternate_layer0_chance": 0.15,
+  "placements_require_layer0_alternate": false,
+  "outer_wall_distance": {
+    "type": "minecraft:uniform",
+    "min_inclusive": 4,
+    "max_inclusive": 6
+  },
+  "distribution_points": {
+    "type": "minecraft:uniform",
+    "min_inclusive": 2,
+    "max_inclusive": 4
+  },
+  "point_offset": {
+    "type": "minecraft:uniform",
+    "min_inclusive": 1,
+    "max_inclusive": 2
+  },
+  "min_gen_offset": -16,
+  "max_gen_offset": 16,
+  "invalid_blocks_threshold": 4
+}

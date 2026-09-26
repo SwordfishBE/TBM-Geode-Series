@@ -1,11 +1,13 @@
 {
   "pack": {
-    "pack_format": 10,
+    "pack_format": 15,
     "supported_formats": [
-      10,
+      15,
       81
     ],
-    "description": "§9More geodes in the Overworld! §Find them all!"
+    "description": "§9More geodes in the Overworld! §Find them all!",
+    "min_format": 15,
+    "max_format": 121
   },
   "overlays": {
     "entries": [
@@ -14,35 +16,99 @@
         "formats": [
           41,
           42
-        ]
+        ],
+        "min_format": 41,
+        "max_format": 42
       },
       {
         "directory": "1-21-overlay",
         "formats": [
           43,
           48
-        ]
+        ],
+        "min_format": 43,
+        "max_format": 48
       },
       {
         "directory": "1-21-2-overlay",
         "formats": [
           49,
           57
-        ]
+        ],
+        "min_format": 49,
+        "max_format": 57
       },
       {
         "directory": "1-21-4-overlay",
         "formats": [
           58,
           70
-        ]
+        ],
+        "min_format": 58,
+        "max_format": 70
       },
       {
         "directory": "1-21-5-overlay",
         "formats": [
           71,
-          81
-        ]
+          88
+        ],
+        "min_format": 71,
+        "max_format": 88
+      },
+      {
+        "directory": "1-21-11-overlay",
+        "formats": [
+          89,
+          107
+        ],
+        "min_format": 89,
+        "max_format": 107
+      },
+      {
+        "directory": "26-3-overlay",
+        "formats": [
+          121,
+          121
+        ],
+        "min_format": 121,
+        "max_format": 121
+      },
+      {
+        "directory": "1-21-11-overlay",
+        "formats": [
+          89,
+          107
+        ],
+        "min_format": 89,
+        "max_format": 107
+      },
+      {
+        "directory": "26-3-overlay",
+        "formats": [
+          121,
+          121
+        ],
+        "min_format": 121,
+        "max_format": 121
+      },
+      {
+        "directory": "1-21-11-overlay",
+        "formats": [
+          89,
+          107
+        ],
+        "min_format": 89,
+        "max_format": 107
+      },
+      {
+        "directory": "26-3-overlay",
+        "formats": [
+          121,
+          121
+        ],
+        "min_format": 121,
+        "max_format": 121
       }
     ]
   }
