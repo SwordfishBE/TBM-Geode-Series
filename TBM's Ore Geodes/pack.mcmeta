@@ -7,7 +7,7 @@
     ],
     "description": "§9More geodes in the Overworld! §Find them all!",
     "min_format": 15,
-    "max_format": 121
+    "max_format": [128, 2]
   },
   "overlays": {
     "entries": [
@@ -75,40 +75,13 @@
         "max_format": 121
       },
       {
-        "directory": "1-21-11-overlay",
+        "directory": "26-4-overlay",
         "formats": [
-          89,
-          107
+          126,
+          128
         ],
-        "min_format": 89,
-        "max_format": 107
-      },
-      {
-        "directory": "26-3-overlay",
-        "formats": [
-          121,
-          121
-        ],
-        "min_format": 121,
-        "max_format": 121
-      },
-      {
-        "directory": "1-21-11-overlay",
-        "formats": [
-          89,
-          107
-        ],
-        "min_format": 89,
-        "max_format": 107
-      },
-      {
-        "directory": "26-3-overlay",
-        "formats": [
-          121,
-          121
-        ],
-        "min_format": 121,
-        "max_format": 121
+        "min_format": 126,
+        "max_format": [128, 2]
       }
     ]
   }
